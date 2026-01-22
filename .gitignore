@@ -1,0 +1,11 @@
+__pycache__
+.claude
+correct-screenshots
+screencapture-festival-sundance-org-2026-01-22-15_20_22.png
+mise.local.toml
+output
+venv
+.env
+.env.local
+*.pem
+.DS_Store
